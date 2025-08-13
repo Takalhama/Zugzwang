@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> "titulo super chamativo" </title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <main class="cartoes" id="cartoes">
+        <article class="cartao">
+            <img src="https://www.viagenspossiveis.com.br/wp-content/uploads/2019/01/Buraco-do-Padre-em-Ponta-Grossa-PR-2.jpg" alt="Imagem fofa" >
+            <h3 class="Buraco do Padre"></h3>
+            <p class="descricao">O Buraco do Padre é um cânion localizado na cidade de Ponta Grossa, no estado do Paraná, Brasil. É uma formação geológica impressionante, com paredes verticais e uma vegetação exuberante ao redor. O local é conhecido por sua beleza natural e atrai visitantes interessados em ecoturismo e atividades ao ar livre.</p>
+        </article>
+    </main>
+
+    <button class="alternar" onclick="esconder()"> Alternar</button>
+<script>
+    function esconder(){
+        var elemento = document.getElementById("cartao");
+    elemento.classList.toggle("desativa");
+    }
+</script>
+</body>
+</html>
